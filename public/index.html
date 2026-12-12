@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mijn Notities</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Mijn Notities</h1>
+
+    <form id="note-form">
+      <input type="text" id="note-title" placeholder="Titel" required>
+      <textarea id="note-content" placeholder="Schrijf je notitie..." rows="4" required></textarea>
+      <button type="submit">Opslaan</button>
+    </form>
+
+    <p id="status" class="status"></p>
+    <section id="notes" class="notes"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

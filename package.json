@@ -1,0 +1,9 @@
+{
+  "name": "notities-app",
+  "version": "1.0.0",
+  "description": "Kleine website om notities te bewaren",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
